@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.idea/
+
+# Personal financial data
+data/*.xls
+data/*.xlsx
+*.xls
+*.xlsx
